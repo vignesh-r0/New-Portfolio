@@ -12,23 +12,26 @@ document.querySelectorAll(".nav-links li a").forEach(n => n.addEventListener("cl
     navLinks.classList.remove("active");
 }));
 
-// Scroll Reveal Animation
-const revealElements = document.querySelectorAll(".section-title, .about-content, .timeline-item, .skill-card, .project-card");
+// Scroll Reveal Animation (Modernized for Bento Cards)
+const revealElements = document.querySelectorAll(".bento-card, .modern-footer");
 
 const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
         if (entry.isIntersecting) {
             entry.target.classList.add("revealed");
+            // Stop observing once revealed
+            revealObserver.unobserve(entry.target);
         }
     });
 }, {
-    threshold: 0.15
+    threshold: 0.1,
+    rootMargin: "0px 0px -50px 0px"
 });
 
 revealElements.forEach((el) => {
     el.style.opacity = "0";
     el.style.transform = "translateY(30px)";
-    el.style.transition = "all 0.8s ease";
+    el.style.transition = "all 0.8s cubic-bezier(0.16, 1, 0.3, 1)";
     revealObserver.observe(el);
 });
 

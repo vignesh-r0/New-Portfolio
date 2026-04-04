@@ -1,215 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Vignesh R - Web Developer & Data Analyst.">
-    <title>Vignesh R | Portfolio</title>
+    <meta name="description" content="Portfolio of Vignesh R - Web Developer.">
+    <title>Vignesh R | Modern Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
-    <div class="blob-cont">
-        <div class="blob blob-one"></div>
-        <div class="blob blob-two"></div>
-        <div class="blob blob-three"></div>
-    </div>
+    <div class="gradient-mesh"></div>
 
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">Vignesh.R</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="btn-primary">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+    <nav class="floating-nav">
+        <a href="#home" class="logo">VR.</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Work</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary nav-cta">Let's Talk</a>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
         </div>
     </nav>
 
-    <header class="hero" id="home">
-        <div class="container hero-content">
-            <div class="hero-image-container">
-                <img src="profile.jpg" alt="Vignesh R" class="hero-profile-img">
-            </div>
-            <span class="greeting">Hello, I'm</span>
-            <h1 class="hero-name">Vignesh R</h1>
-            <h2 class="hero-role">Web Developer | Data Analyst</h2>
-            <p class="hero-tagline">Blending technical proficiency with "Vibe Coding" for engaging solutions.</p>
-            <div class="hero-btns">
-                <a href="#projects" class="btn-primary">View My Work</a>
-                <a href="#contact" class="btn-secondary">Contact Me</a>
-            </div>
-        </div>
-    </header>
-
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <p>
-                    Ambitious MBA graduate with over 2 years of diverse experience spanning web development, data
-                    analysis, and medical billing.
-                    Recognized for strong problem-solving skills, adaptability, and a results-oriented mindset.
-                </p>
-                <p>
-                    Known for balancing smart work and hard work with a positive outlook, while fostering effective
-                    collaboration and clear communication.
-                    Driven by a passion for learning and delivering value, with a commitment to achieving excellence and
-                    contributing meaningfully to organizational growth and success.
-                </p>
-                <div class="education-card">
-                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-                    <div class="edu-item">
-                        <h4>Master of Business Administration (MBA)</h4>
-                        <p class="edu-year">2021-2023</p>
-                        <p class="edu-desc">Specialization - Human Resources (HR)<br>Bharathidasan University, Bharath
-                            Institute of Management, Thanjavur, Tamil Nadu.</p>
-                    </div>
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="home" class="hero bento-card hero-span">
+            <div class="hero-content">
+                <div class="badge">Available for Work</div>
+                <h1 class="hero-name">Hi, I'm Vignesh.</h1>
+                <h2 class="hero-role">A passionate Web Developer.</h2>
+                <p class="hero-tagline">Blending technical proficiency with "Vibe Coding" to build intuitive, engaging, and modern web experiences.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">View Projects</a>
+                    <a href="resume.pdf" class="btn-secondary" download="Vignesh_R_Resume.pdf"><i class="fas fa-file-download"></i> Resume</a>
+                    <a href="https://github.com/vignesh-r0" target="_blank" class="btn-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/vignesh-r-08b7b6290/" target="_blank" class="btn-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Work History</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">Oct 2024 – Present</div>
-                    <div class="timeline-content">
-                        <h3>Web Developer & Data Analyst</h3>
-                        <h4>Total Outsource Management</h4>
-                        <p>Contributed to multiple projects enhancing expertise in web development, data analysis, data
-                            mining, and CIBIL management.</p>
-                        <ul>
-                            <li><strong>Web Development:</strong> Designed and developed responsive websites and
-                                e-commerce platforms using modern tools.</li>
-                            <li><strong>Data Mining:</strong> Categorized USA business datasets across seven sectors
-                                using classification and clustering.</li>
-                            <li><strong>CIBIL Management:</strong> Processed USA People CIBIL data (90+ entries/day)
-                                with >80% accuracy.</li>
-                        </ul>
-                    </div>
+            <div class="hero-visual">
+                <div class="profile-wrapper">
+                    <img src="profile.jpg" alt="Vignesh R" class="profile-img">
+                    <div class="floating-badge top-right"><i class="fas fa-code"></i></div>
+                    <div class="floating-badge bottom-left"><i class="fas fa-laptop-code"></i></div>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">Mar 2024 – Oct 2024</div>
-                    <div class="timeline-content">
+            </div>
+        </section>
+
+        <!-- Bento Grid Layout -->
+        <div class="bento-grid">
+            
+            <!-- About Me -->
+            <section id="about" class="bento-card about-span">
+                <div class="card-header">
+                    <div class="icon-box"><i class="fas fa-user-astronaut"></i></div>
+                    <h2>About Me</h2>
+                </div>
+                <p>Professional with 2 years of experience working on different projects in web development, data mining, and medical billing. Familiar with AI tools and focused on maintaining accuracy and attention to detail.</p>
+                <p style="margin-top: 1rem;">Experienced in client handling, meeting deadlines, and completing tasks on time. Willing to learn and contribute to team and organizational goals.</p>
+            </section>
+
+            <!-- Education -->
+            <section class="bento-card edu-card">
+                <div class="card-header">
+                    <div class="icon-box"><i class="fas fa-graduation-cap"></i></div>
+                    <h2>Education</h2>
+                </div>
+                <div class="edu-item">
+                    <h3>MBA (Human Resources)</h3>
+                    <p class="edu-school">Bharath Institute of Management</p>
+                    <p class="edu-year">2021-2023</p>
+                </div>
+            </section>
+
+            <!-- Experience -->
+            <section id="experience" class="bento-card exp-span">
+                <div class="card-header">
+                    <div class="icon-box"><i class="fas fa-briefcase"></i></div>
+                    <h2>Experience</h2>
+                </div>
+                <div class="exp-timeline">
+                    <div class="exp-item">
+                        <div class="exp-dot"></div>
+                        <p class="exp-date">Oct 2024 – Feb 2026</p>
+                        <h3>Web Developer</h3>
+                        <p class="exp-company">Total Outsource Management</p>
+                        <p class="exp-desc">Gathered client requirements and built modern sites using HTML/CSS/JS and AI tools (Antigravity, Firebase, Lovable).</p>
+                    </div>
+                    <div class="exp-item">
+                        <div class="exp-dot"></div>
+                        <h3>Data Mining Specialist</h3>
+                        <p class="exp-company">Total Outsource Management</p>
+                        <p class="exp-desc">Extracted and organized data for US-based projects. Prepared documents and clean, structured reports using MS Office 365 and AI tools.</p>
+                    </div>
+                    <div class="exp-item">
+                        <div class="exp-dot"></div>
+                        <p class="exp-date">Mar 2024 – Oct 2024</p>
                         <h3>Processor</h3>
-                        <h4>Exela Technologies</h4>
-                        <p>Responsible for US healthcare billing, claim submissions, payment posting, and patient data
-                            management.</p>
-                        <ul>
-                            <li>Developed strong attention to detail and accuracy in a fast-paced environment.</li>
-                            <li>Ensured data accuracy and productivity consistency.</li>
-                        </ul>
+                        <p class="exp-company">Exela Technologies</p>
+                        <p class="exp-desc">Handled US healthcare billing and QC of claims. Verified patient data and corrected missing details before claim submission to reduce errors.</p>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
+            </section>
 
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <i class="fas fa-code"></i>
-                    <h3>Development</h3>
-                    <ul>
-                        <li>Web Application Design & Build</li>
-                        <li>Vibe Coding & Creative Development</li>
-                        <li>HTML, CSS, JavaScript</li>
-                    </ul>
+            <!-- Skills -->
+            <section id="skills" class="bento-card skills-span">
+                <div class="card-header">
+                    <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                    <h2>Superpowers</h2>
                 </div>
-                <div class="skill-card">
-                    <i class="fas fa-chart-line"></i>
-                    <h3>Data & Analysis</h3>
-                    <ul>
-                        <li>Data Analysis & Visualization</li>
-                        <li>Excel (Segmentation, Clustering)</li>
-                        <li>Pattern Recognition</li>
-                    </ul>
+                <div class="skills-tags">
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">AI Agents</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Vercel</span>
+                    <span class="skill-tag">JavaScript / HTML</span>
+                    <span class="skill-tag">Data Extraction</span>
+                    <span class="skill-tag">Prompt Engineering</span>
                 </div>
-                <div class="skill-card">
-                    <i class="fas fa-robot"></i>
-                    <h3>AI & Tools</h3>
-                    <ul>
-                        <li>AI Tools & Integration</li>
-                        <li>Prompt Engineering</li>
-                        <li>Microsoft 365 Productivity Suite</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+            </section>
 
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title">Project & Internship</h2>
-            <div class="project-card">
-                <div class="project-info">
-                    <h3>Eagle Electronics Internship</h3>
-                    <p class="project-role">Research Intern</p>
-                    <p class="project-desc">
-                        <strong>Title:</strong> Study on the Impact of Compensation on Employee Satisfaction and
-                        Motivation.
-                    </p>
-                    <p>
-                        Studied how salary, incentives, and benefits affect employee motivation and job satisfaction.
-                        Collected and analyzed employee feedback to understand factors improving workplace morale.
-                        Learned practical research skills, data handling, and report writing.
-                    </p>
+            <!-- Projects -->
+            <section id="projects" class="bento-card projects-span">
+                <div class="card-header">
+                    <div class="icon-box"><i class="fas fa-rocket"></i></div>
+                    <h2>Featured Work</h2>
                 </div>
-            </div>
-        </div>
-    </section>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem;">
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3><a href="https://bigfootgroups.com/" target="_blank" style="text-decoration: none; color: inherit;">Bigfoot Logistics <i class="fas fa-external-link-alt" style="font-size: 0.8em; margin-left: 5px; color: var(--primary);"></i></a></h3>
+                            <p class="project-role">Web Development</p>
+                            <p class="project-desc">Built a fully responsive, modern website for a logistics company using AI tools and web technologies.</p>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3><a href="https://flappy-bird-steel.vercel.app/" target="_blank" style="text-decoration: none; color: inherit;">Flappy Bird Clone <i class="fas fa-external-link-alt" style="font-size: 0.8em; margin-left: 5px; color: var(--primary);"></i></a></h3>
+                            <p class="project-role">Game Development</p>
+                            <p class="project-desc">Developed an interactive, hit-box based web game using fundamental HTML, CSS, and plain JavaScript logic.</p>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-content">
+                            <h3>Eagle Electronics Internship</h3>
+                            <p class="project-role">Research & Data Handling</p>
+                            <p class="project-desc">Study on the impact of compensation on satisfaction. Collected and analyzed feedback, solidifying data handling skills.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    <footer id="contact" class="footer">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <span>+91 90034 28123</span>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <a href="mailto:rvignesh1122@gmail.com">rvignesh1122@gmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Thanjavur, Tamilnadu, 613009</span>
-                    </div>
-                </div>
-                <div class="social-links">
-                    <a href="https://github.com/vignesh-r0" target="_blank" aria-label="GitHub"><i
-                            class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/vignesh-r-08b7b6290/" target="_blank" aria-label="LinkedIn"><i
-                            class="fab fa-linkedin"></i></a>
-                </div>
+        </div> <!-- End Bento Grid -->
+    </main>
+
+    <footer id="contact" class="modern-footer">
+        <div class="footer-content">
+            <h2>Ready to build something amazing?</h2>
+            <a href="mailto:rvignesh1122@gmail.com" class="btn-primary large-btn">Hit Me Up <i class="fas fa-paper-plane"></i></a>
+            
+            <div class="contact-details">
+                <p><i class="fas fa-phone"></i> +91 90034 28123</p>
+                <p><i class="fas fa-map-marker-alt"></i> Thanjavur, Tamilnadu, 613009</p>
             </div>
-            <p class="copyright">&copy; 2026 Vignesh R. All rights reserved.</p>
+            
+            <p class="copyright">&copy; 2026 Vignesh R. Designed with a modern vibe.</p>
         </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
-
 </html>
